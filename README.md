@@ -39,27 +39,6 @@ Kết quả gồm video demo (khung nhận diện và heatmap trực tiếp), fi
 
 Lưu ý: Hãy kiểm tra 4 góc cho từng video, vì góc sai sẽ làm sai toàn bộ tọa độ.
 
-## Cách hoạt động
-
-1. BadmintonPlayerNet tìm hộp bao quanh vận động viên.
-2. Lấy trung điểm cạnh dưới của hộp làm vị trí bàn chân.
-3. Dùng Homography đổi từ pixel sang mét trên sân 6,10 m × 13,40 m.
-4. Loại người ngoài sân (biên hai bên 0,25 m, biên cuối sân 0,40 m), giữ tối đa 4 người.
-5. Lấy các điểm ở nửa sân gần để vẽ heatmap (làm mượt Gaussian, nén logarit).
-
-## Mô hình và tham số
-
-| Mục | Giá trị |
-| --- | --- |
-| Backbone | Tích chập tách chiều sâu, khối residual, SPPF rút gọn |
-| Đầu ra | Lưới 20 × 20, tách nhánh objectness và nhánh hộp |
-| Hàm mất mát | Focal BCE cho objectness, CIoU và Smooth L1 cho hộp |
-| Kích thước ảnh | 320 × 320 |
-| Epoch / batch | 70 / 16 |
-| Tối ưu | AdamW (lr 0,0018), cosine annealing |
-| Tăng cường dữ liệu | Lật ngang, đổi màu HSV, ảnh xám, đảo kênh màu, độ sáng, làm mờ, zoom và dịch |
-| Ngưỡng tin cậy / NMS | 0,35 / 0,45 |
-
 ## Kết quả trên video huấn luyện
 
 Thống kê 4.179 điểm ở nửa sân gần:
