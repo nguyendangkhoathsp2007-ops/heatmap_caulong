@@ -17,7 +17,6 @@ Mô hình nhận diện **BadmintonPlayerNet** được viết bằng PyTorch v�
 
 
 
-
 ## Cài đặt
 
 ```bash
