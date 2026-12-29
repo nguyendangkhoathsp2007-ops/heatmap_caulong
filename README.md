@@ -12,10 +12,7 @@ Mô hình nhận diện **BadmintonPlayerNet** được viết bằng PyTorch v�
 5. Hồ Đoàn Nhựt Thắng
 
 ## Video demo 
-
-
-
-
+https://youtu.be/wBUxVWcujK0
 
 ## Cài đặt
 
