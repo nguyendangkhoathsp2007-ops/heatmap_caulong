@@ -1,5 +1,5 @@
 # Heatmap vùng hoạt động của vận động viên cầu lông (nửa sân)
-Đồ án giữa kỳ môn **Nhập môn Trí tuệ Nhân tạo**.
+Dự án giữa kỳ môn **Nhập môn Trí tuệ Nhân tạo**.
 Mô hình nhận diện **BadmintonPlayerNet** được viết bằng PyTorch và huấn luyện từ đầu. YOLOv8n có sẵn **chỉ dùng để tạo nhãn dữ liệu**, không dùng khi nhận diện.
 
 ## Thành viên
@@ -37,30 +37,7 @@ python run_auto.py ten_video.mp4 --manual --demo-sec 100
 
 Kết quả gồm video demo (khung nhận diện và heatmap trực tiếp), file CSV tọa độ và ảnh heatmap. Với video khác `input_video.mp4`, tên file có kèm tên video: `demo_<video>.mp4`, `foot_points_<video>.csv`, `heatmap_<video>.png`.
 
-### Chọn 4 góc sân
-
-Chương trình tự dò 4 góc **nguyên sân** và lưu vào `court_full_<video>.json`. Khi cửa sổ xem trước hiện ra, hoặc khi không dò được:
-
-- Bấm theo thứ tự: xa-trái, xa-phải, gần-phải, gần-trái.
-- `Enter` để xác nhận, `R` để chọn lại, `Esc` để hủy.
-
-Hãy kiểm tra 4 góc cho từng video, vì góc sai sẽ làm sai toàn bộ tọa độ.
-
-## Huấn luyện lại
-
-Đặt các video vào thư mục dự án, rồi chạy:
-
-```bash
-python 1_extract_frames.py            # cắt 1 ảnh mỗi 1,5 giây vào dataset_raw/<video>/
-python 2_auto_label.py                # tạo nhãn vào dataset/
-python 3_train_custom_model.py        # train và lưu weights/badminton_net.pth
-```
-
-Thêm video mới: chép vào thư mục rồi chạy lại 3 lệnh. Video đã cắt và đã gán nhãn được bỏ qua.
-
-- Từ 3 video trở lên: một video được giữ riêng làm validation.
-- Có 1 hoặc 2 video: 80% đầu mỗi video để train, 20% cuối để validation.
-- Tự chọn video validation: `python 3_train_custom_model.py --val-videos ten_video`
+Lưu ý: Hãy kiểm tra 4 góc cho từng video, vì góc sai sẽ làm sai toàn bộ tọa độ.
 
 ## Cách hoạt động
 
@@ -98,16 +75,16 @@ Thống kê 4.179 điểm ở nửa sân gần:
 ## Cấu trúc thư mục
 
 ```text
-├── config.py                   # đường dẫn và tham số
-├── custom_model.py             # BadmintonPlayerNet, loss, giải mã dự đoán
-├── court_utils.py              # 4 góc sân, Homography, lọc người, vẽ
+├── config.py                   
+├── custom_model.py             
+├── court_utils.py              
 ├── 1_extract_frames.py
 ├── 2_auto_label.py
 ├── 3_train_custom_model.py
-├── 4_process_video.py          # xuất CSV rồi vẽ heatmap
+├── 4_process_video.py         
 ├── 5_plot_heatmap.py
-├── 6_make_demo.py              # video demo 2x, tối đa 100 giây
-├── run_auto.py                 # chạy một lệnh
+├── 6_make_demo.py             
+├── run_auto.py                
 ├── chon_video_va_chay.py
 ├── CHAY_CHON_VIDEO.bat
 └── weights/badminton_net.pth
