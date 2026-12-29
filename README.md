@@ -1,10 +1,8 @@
 # Heatmap vùng hoạt động của vận động viên cầu lông (nửa sân)
-
 Đồ án giữa kỳ môn **Nhập môn Trí tuệ Nhân tạo**.
 Mô hình nhận diện **BadmintonPlayerNet** được viết bằng PyTorch và huấn luyện từ đầu. YOLOv8n có sẵn **chỉ dùng để tạo nhãn dữ liệu**, không dùng khi nhận diện.
 
 ## Thành viên
-
 1. Nguyễn Đăng Khoa
 2. Phạm Hùng Khổng
 3. Lê Trung Nghĩa
@@ -13,6 +11,7 @@ Mô hình nhận diện **BadmintonPlayerNet** được viết bằng PyTorch v�
 
 ## Video demo 
 https://youtu.be/wBUxVWcujK0
+https://drive.google.com/drive/folders/1fNSETzlyYhA0v5OlVwTMpVETb9njO9JP?usp=sharing
 
 ## Cài đặt
 
