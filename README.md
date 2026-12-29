@@ -1,7 +1,6 @@
 # Heatmap vùng hoạt động của vận động viên cầu lông (nửa sân)
 
-Đồ án cuối kỳ môn **Nhập môn Trí tuệ Nhân tạo**. Chương trình nhận diện vận động viên trong video cầu lông, quy đổi vị trí bàn chân sang tọa độ sân thật (mét) và vẽ heatmap cho **nửa sân gần camera**.
-
+Đồ án giữa kỳ môn **Nhập môn Trí tuệ Nhân tạo**.
 Mô hình nhận diện **BadmintonPlayerNet** được viết bằng PyTorch và huấn luyện từ đầu. YOLOv8n có sẵn **chỉ dùng để tạo nhãn dữ liệu**, không dùng khi nhận diện.
 
 ## Thành viên
@@ -11,6 +10,9 @@ Mô hình nhận diện **BadmintonPlayerNet** được viết bằng PyTorch v�
 3. Lê Trung Nghĩa
 4. Phạm Trọng Nguyên
 5. Hồ Đoàn Nhựt Thắng
+
+## Video demo 
+
 
 ## Cài đặt
 
@@ -31,8 +33,6 @@ Cần có file `weights/badminton_net.pth`.
 python run_auto.py ten_video.mp4
 python run_auto.py ten_video.mp4 --manual --demo-sec 100
 ```
-
-Không truyền tên video thì chương trình dùng `input_video.mp4`.
 
 Kết quả gồm video demo (khung nhận diện và heatmap trực tiếp), file CSV tọa độ và ảnh heatmap. Với video khác `input_video.mp4`, tên file có kèm tên video: `demo_<video>.mp4`, `foot_points_<video>.csv`, `heatmap_<video>.png`.
 
