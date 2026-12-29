@@ -53,7 +53,6 @@ Thống kê 4.179 điểm ở nửa sân gần:
 
 ## Cấu trúc thư mục
 
-```text
 ├── config.py                   
 ├── custom_model.py             
 ├── court_utils.py              
@@ -67,7 +66,6 @@ Thống kê 4.179 điểm ở nửa sân gần:
 ├── chon_video_va_chay.py
 ├── CHAY_CHON_VIDEO.bat
 └── weights/badminton_net.pth
-```
 
 ## Hạn chế
 
