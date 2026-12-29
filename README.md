@@ -51,22 +51,6 @@ Thống kê 4.179 điểm ở nửa sân gần:
 
 ![Heatmap nửa sân](output_heatmap_half.png)
 
-## Cấu trúc thư mục
-
-├── config.py                   
-├── custom_model.py             
-├── court_utils.py              
-├── 1_extract_frames.py
-├── 2_auto_label.py
-├── 3_train_custom_model.py
-├── 4_process_video.py         
-├── 5_plot_heatmap.py
-├── 6_make_demo.py             
-├── run_auto.py                
-├── chon_video_va_chay.py
-├── CHAY_CHON_VIDEO.bat
-└── weights/badminton_net.pth
-
 ## Hạn chế
 
 - Dữ liệu huấn luyện còn ít video, nên với góc quay, màu sân hoặc màu áo lạ, mô hình có thể bỏ sót hoặc nhận nhầm.
