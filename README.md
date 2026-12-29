@@ -2,6 +2,10 @@
 Dự án giữa kỳ môn **Nhập môn Trí tuệ Nhân tạo**.
 Mô hình nhận diện **BadmintonPlayerNet** được viết bằng PyTorch và huấn luyện từ đầu. YOLOv8n có sẵn **chỉ dùng để tạo nhãn dữ liệu**, không dùng khi nhận diện.
 
+## Video demo
+
+https://youtu.be/KnC1Izb3H0I?si=CR76Rc5vQn4kjVpP
+
 ## Thành viên
 1. Nguyễn Đăng Khoa
 2. Phạm Hùng Khổng
